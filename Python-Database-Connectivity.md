@@ -1,4 +1,4 @@
-
+```
 def main():
     conn = sqlite3.connect('SAMPLE.db')
     cursor = conn.cursor()
@@ -35,3 +35,4 @@ def main():
         rowout.append(row)
     return rowout    
     conn.close()
+```
