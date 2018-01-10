@@ -1,5 +1,3 @@
-# Complete the function below.
-
 def main():
     conn = sqlite3.connect('SAMPLE.db')
     cursor = conn.cursor()
@@ -36,6 +34,3 @@ def main():
         rowout.append(row)
     return rowout    
     conn.close()
-
-
-'''For testing the code, no input is required'''
